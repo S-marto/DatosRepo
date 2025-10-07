@@ -1,0 +1,7 @@
+{
+  "contacts": [
+    { "id": 1, "name": "John Doe", "email": "john@gmail.com" },
+    { "id": 2, "name": "Marto", "email": "marto@gmail.com" },
+    { "id": 3, "name": "Laura", "email": "laura@gmail.com" }
+  ]
+}
